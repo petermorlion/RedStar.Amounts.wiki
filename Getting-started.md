@@ -11,4 +11,4 @@ After the UnitManager knows all the units to use, you can start working with amo
     Console.WriteLine(myWeightOnTheMoon); // 45.5 Kg
     Console.WriteLine(myWeightOnTheMoon == new Amount(45.5, MassUnits.KiloGram)); // True
 
-Read more on using [composite units](Composite-units) or registering your own units.
+Read more on using [composite units](Composite-units) or [registering your own units](Registering-your-own-units).
