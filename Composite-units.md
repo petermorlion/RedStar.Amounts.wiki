@@ -14,4 +14,4 @@ Or go totally crazy:
 
     var something = new Amount(8, PressureUnits.Bar / VolumeUnits.Meter3 / TimeUnits.Hour);
 
-If you're often using the same composite unit that isn't included by default in RedStar.Amounts, consider registering your own units.
+If you're often using the same composite unit that isn't included by default in RedStar.Amounts, consider [registering your own units](Registering-your-own-units).
