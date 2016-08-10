@@ -5,4 +5,26 @@ Working with Amounts is easy and should be self explanatory:
     Console.WriteLine(myWeightOnTheMoon); // 45.5 Kg
     Console.WriteLine(myWeightOnTheMoon == new Amount(45.5, MassUnits.KiloGram)); // True
 
-Read more on using [composite units](Composite-units) or [registering your own units](Registering-your-own-units).
+Amounts can be used as would be expected:
+
+## Comparison
+
+    var weightOfCar = new Amount(2000, MassUnits.KiloGram);
+    var weightOfTruck = new Amount(10000, MassUnits.KiloGram);
+    Console.WriteLine(weightOfCar < weightOfTruck); // true
+
+All operators are supported: `<`, `<=`, `==`, `>=`, `>`, `!=`
+
+## Maths
+
+    var length1 = new Amount(3, LengthUnits.Meter);
+    var length2 = new Amount(7, LengthUnits.Meter);
+    Console.WriteLine(length1 + length2); // 10 m
+
+All operators are supported: `/`, `*`, `+`, `-`
+
+## There's more!
+
+ - There are some interesting [helper methods](Helper-methods). 
+ - Read more on using [composite units](Composite-units) 
+ - You can [register your own units](Registering-your-own-units).
