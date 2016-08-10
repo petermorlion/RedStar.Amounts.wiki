@@ -4,6 +4,7 @@ This wiki contains the documentation for RedStar.Amounts:
 
  - [Getting Started](Getting-started)
  - [The Basics](The-basics)
+ - [Helper methods](Helper-methods)
  - [Composite units](Composite-units)
  - [Registering your own units](Registering-your-own-units)
 
