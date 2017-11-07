@@ -15,11 +15,11 @@ So this JSON:
         unit: m
     }
 
-will convert to ´new Amount(3.4, LengthUnits.Meter)´, and vice-versa. Make sure you have [registered the units](Getting-started) though.
+will convert to `new Amount(3.4, LengthUnits.Meter)`, and vice-versa. Make sure you have [registered the units](Getting-started) though.
 
 ## StringAmountJsonConverter
 
-This converter will convert an Amount to and from a regular string. So ´3.4 m´ will convert to ´new Amount(3.4, LengthUnits.Meter)´, and vice-versa. Once again, don't forget to [register the units](Getting-started).
+This converter will convert an Amount to and from a regular string. So `3.4 m` will convert to `new Amount(3.4, LengthUnits.Meter)`, and vice-versa. Once again, don't forget to [register the units](Getting-started).
 
 ## Usages
 
