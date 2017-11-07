@@ -23,6 +23,6 @@ This converter will convert an Amount to and from a regular string. So `3.4 m` w
 
 ## Usages
 
-The ´StringAmountJsonConverter´ can be useful if you are serializing a large amount of Amounts. This can mean a significant optimization because the string representation takes considerably less characters than the object notation.
+The `StringAmountJsonConverter` can be useful if you are serializing a large amount of Amounts. This can mean a significant optimization because the string representation takes considerably less characters than the object notation.
 
 If the size of your JSON string isn't an issue, the ´ObjectAmountJsonConverter´ is the more interesting choice, because an application with no knowledge of RedStar.Amounts can read the value as a double without needing to parse it.
