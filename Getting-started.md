@@ -6,7 +6,7 @@ This will install the package with the basic classes. The most important of thos
 
 In fact, RedStar.Amounts doesn't require anything else, although you probably want to work with the standard units. In that case, install the RedStar.Amounts.StandardUnits package:
 
-    https://www.nuget.org/packages/RedStar.Amounts.StandardUnits/
+    Install-Package RedStar.Amounts.StandardUnits
 
 Then, all you need is one line of code, before you start using Amounts:
 
